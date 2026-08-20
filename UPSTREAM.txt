@@ -1,0 +1,9 @@
+OpenGW source base
+===================
+
+Upstream: https://github.com/capehill/opengw
+Commit: aaee6c2cac391ffcbd01b697d939db15869eaea4
+License: GPL-3.0-or-later (see LICENSE.OpenGW.txt)
+
+The upstream substitute sounds directory is intentionally not vendored. The
+native port loads the user's Geometry Wars BANK4 audio files instead.

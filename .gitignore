@@ -1,0 +1,5 @@
+build/
+opengw
+opengw-*
+scores.sav
+*.log
